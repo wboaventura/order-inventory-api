@@ -1,6 +1,6 @@
 package com.wboaventura.pedidos_estoque.service;
 
-import com.wboaventura.pedidos_estoque.dto.ProductRequest;
+import com.wboaventura.pedidos_estoque.dto.product.ProductRequest;
 import com.wboaventura.pedidos_estoque.entity.Product;
 import com.wboaventura.pedidos_estoque.exception.ResourceNotFoundException;
 import com.wboaventura.pedidos_estoque.repository.ProductRepository;

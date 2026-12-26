@@ -1,9 +1,9 @@
 package com.wboaventura.pedidos_estoque.controller;
 
-import com.wboaventura.pedidos_estoque.dto.ProductRequest;
-import com.wboaventura.pedidos_estoque.dto.ProductResponse;
-import com.wboaventura.pedidos_estoque.dto.ProductUpdateRequest;
-import com.wboaventura.pedidos_estoque.dto.StockEntryRequest;
+import com.wboaventura.pedidos_estoque.dto.product.ProductRequest;
+import com.wboaventura.pedidos_estoque.dto.product.ProductResponse;
+import com.wboaventura.pedidos_estoque.dto.product.ProductUpdateRequest;
+import com.wboaventura.pedidos_estoque.dto.product.StockEntryRequest;
 import com.wboaventura.pedidos_estoque.service.ProductService;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
