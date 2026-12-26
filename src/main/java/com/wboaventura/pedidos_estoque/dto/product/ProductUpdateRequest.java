@@ -1,4 +1,4 @@
-package com.wboaventura.pedidos_estoque.dto;
+package com.wboaventura.pedidos_estoque.dto.product;
 
 import jakarta.validation.constraints.*;
 
