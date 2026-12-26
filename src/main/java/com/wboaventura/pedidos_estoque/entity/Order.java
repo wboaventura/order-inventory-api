@@ -1,6 +1,5 @@
-package com.wboaventura.pedidos_estoque.entyty;
+package com.wboaventura.pedidos_estoque.entity;
 
-import com.wboaventura.pedidos_estoque.OrderStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

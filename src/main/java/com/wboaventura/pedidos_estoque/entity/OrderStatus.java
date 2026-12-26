@@ -1,4 +1,4 @@
-package com.wboaventura.pedidos_estoque;
+package com.wboaventura.pedidos_estoque.entity;
 
 public enum OrderStatus {
 

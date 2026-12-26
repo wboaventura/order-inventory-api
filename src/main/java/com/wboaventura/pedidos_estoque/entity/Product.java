@@ -1,4 +1,4 @@
-package com.wboaventura.pedidos_estoque.entyty;
+package com.wboaventura.pedidos_estoque.entity;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -49,6 +49,15 @@ public class Product {
             throw new IllegalArgumentException("Quantidade deve ser positiva");
         }
         stockQuantity+= quantity;
+    }
+
+    public void update(String name, BigDecimal price) {
+        this.name = name;
+        this.price = price;
+    }
+
+    public void deactivate() {
+        this.active = false;
     }
 
 }
