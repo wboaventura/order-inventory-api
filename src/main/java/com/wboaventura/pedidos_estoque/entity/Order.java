@@ -30,6 +30,9 @@ public class Order {
 
     private BigDecimal total = BigDecimal.ZERO;
 
+    @Version
+    private Long version;
+
     @CreationTimestamp
     @Column(updatable = false)
     private LocalDateTime createdAt;
