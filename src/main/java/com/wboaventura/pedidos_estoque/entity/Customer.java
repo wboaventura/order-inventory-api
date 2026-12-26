@@ -1,4 +1,4 @@
-package com.wboaventura.pedidos_estoque.entyty;
+package com.wboaventura.pedidos_estoque.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
