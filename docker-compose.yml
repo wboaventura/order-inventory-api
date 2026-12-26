@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: order-postgres
+    environment:
+      POSTGRES_DB: orders
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+    ports:
+      - "5434:5432"
+    volumes:
+      - order-postgres-data:/var/lib/postgresql
+
+volumes:
+  order-postgres-data:
